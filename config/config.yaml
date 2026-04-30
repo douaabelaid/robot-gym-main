@@ -1,0 +1,47 @@
+# FITNESS COACH - Configuration (Jetson Nano 4GB + OAK-D Lite)
+# Standalone — no PC server, no Bluetooth, no LCD
+# ====================================================================
+
+camera:
+  width: 320
+  height: 240
+  fps: 15
+  device: 0
+  use_oakd: true    # OAK-D Lite via DepthAI
+
+pose:
+  model_path: "yolov8n-pose.pt"
+  min_detection_confidence: 0.4
+  min_tracking_confidence: 0.4
+  imgsz: 224
+
+biomechanics:
+  squat:
+    min_knee_angle: 85
+    max_knee_angle: 160
+    min_hip_angle: 80
+    max_hip_angle: 120
+  pushup:
+    min_elbow_angle: 70
+    max_elbow_angle: 160
+
+coaching:
+  error_cooldown_sec: 25
+  encouragement_interval_sec: 40
+
+tts:
+  rate: 140
+  volume: 180
+  hdmi_sink: alsa_output.platform-70030000.hda.hdmi-stereo
+
+servo:
+  channel: 0
+  i2c_bus: 1
+  i2c_addr: 0x40
+
+session:
+  duration_minutes: 30
+
+web:
+  enabled: true
+  port: 8080

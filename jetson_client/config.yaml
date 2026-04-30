@@ -1,0 +1,147 @@
+# ============================================================
+# ROBOT-GYM V3 — Complete Hardware Integration  
+# Jetson Nano 4GB + OAK-D Lite + USB Kisonli Speaker + TouchScreen + Servo
+# Audio: espeak -> PulseAudio -> USB Speaker (fallback HDMI)
+# Display: 3.5" HDMI TouchScreen + Web Dashboard
+# Servo: Auto-positioning with person detection
+# ============================================================
+
+camera:
+  width: 320
+  height: 240
+  fps: 15
+  device: "OAK-D"
+
+pose:
+  model_path: "~/models/yolov8n-pose.pt"
+  imgsz: 224
+  conf: 0.4
+  device: 0
+
+biomechanics:
+  squat_angles:
+    knee_min: 70
+    knee_max: 170
+    hip_min: 80
+    hip_max: 170
+  pushup_angles:
+    elbow_min: 40
+    elbow_max: 160
+    shoulder_min: 60
+    shoulder_max: 180
+
+coaching:
+  feedback_interval: 3.0
+  encouragement_interval: 10.0
+  error_threshold: 3
+
+tts:
+  engine: "espeak"
+  voice: "en"
+  speed: 150
+  volume: 80
+  memory_check: true
+  memory_limit: 100
+
+servo:
+  enabled: true
+  channel: 0
+  min_pulse: 150
+  max_pulse: 500
+  center_pulse: 325
+  speed: 0.1
+  smoothing: 5
+  auto_track: true
+  track_sensitivity: 30
+  center_zone: 50
+
+audio:
+  hdmi_sink: "alsa_output.platform-70030000.hda.hdmi-stereo"
+  usb_sink: "alsa_output.usb-C-Media_Electronics_Inc._USB_PnP_Sound_Device-00.analog-stereo"
+  fallback_hdmi: true
+  pulse_server: "unix:/run/user/1000/pulse/native"
+  
+display:
+  fullscreen: true
+  width: 480
+  height: 320
+  
+servo_controller:
+  i2c_address: 0x40
+  frequency: 50
+
+touchscreen:
+  enabled: true
+  device: "/dev/input/touchscreen"
+
+hardware:
+  gpio_pins:
+    servo_enable: 18
+    led_status: 16
+  
+network:
+  jetson_ip: "10.37.139.83"
+  
+web:
+  host: "0.0.0.0"
+  port: 8080
+  dashboard_url: "http://10.37.139.83:8080"
+  encouragement_interval_sec: 40
+
+tracking:
+  lock_duration: 1800
+  tracking_lost_threshold: 5.0
+
+# Audio configuration (USB Kisonli Speaker + HDMI fallback)
+audio:
+  enabled: true
+  usb_preferred: true      # Prefer USB over HDMI
+  volume: 80              # Default volume percentage
+  kisonli_patterns:       # Patterns to detect Kisonli speaker
+    - "Kisonli"
+    - "USB Audio"
+    - "0d8c:"             # Common USB audio chip
+
+tts:
+  enabled: true
+  rate: 140              # words per minute (espeak -s)
+  volume: 180            # amplitude 0-200 (espeak -a)
+  hdmi_sink: alsa_output.platform-70030000.hda.hdmi-stereo
+
+servo:
+  enabled: true
+  channel: 0              # PCA9685 output channel (pan)
+  i2c_bus: 1              # /dev/i2c-1
+  i2c_addr: 0x40          # PCA9685 default address
+  # SG-5010 servo timing
+  pulse_min: 123          # 600μs pulse (left limit)
+  pulse_center: 307       # 1500μs pulse (center)
+  pulse_max: 492          # 2400μs pulse (right limit)
+  # Auto-positioning
+  auto_positioning: true  # Enable auto-scan for person
+  auto_scan_range: 60     # Scan range in degrees
+  scan_speed: 2           # Degrees per second
+  smoothing: 0.15         # Tracking smoothness (0-1)
+  deadzone: 0.05          # Ignore small movements
+
+web:
+  enabled: true
+  port: 8080
+  host: 0.0.0.0
+  stream_quality: 60      # JPEG quality for video stream
+
+# TouchScreen GUI configuration
+gui:
+  enabled: true
+  width: 480              # Screen width
+  height: 320             # Screen height
+  fullscreen: true        # Use fullscreen mode
+  hide_cursor: true       # Hide mouse cursor
+
+# System boot sequence
+boot:
+  enabled: true
+  audio_test: true        # Test audio during boot
+  hardware_check: true    # Check all hardware
+  wifi_required: false    # Continue without WiFi
+  welcome_message: "Hello! Let's start your fitness journey."

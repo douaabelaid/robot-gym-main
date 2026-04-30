@@ -1,0 +1,331 @@
+[
+  {
+    "date": "2026-04-13 17:15",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 19,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 19s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "date": "2026-04-13 17:18",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 18,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 18s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "date": "2026-04-13 17:21",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 37,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 37s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "date": "2026-04-13 17:34",
+    "exercise": "squat",
+    "rep_count": 3,
+    "duration_secs": 47,
+    "error_counts": {
+      "asymmetry": 249
+    },
+    "avg_angles": {
+      "avg_knee": 132.4,
+      "left_hip": 138.1,
+      "right_hip": 104.8,
+      "avg_hip": 121.5
+    },
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 3\nDuration : 0m 47s\n\n\ud83d\udc22 Slow pace. Try to increase tempo.\n\n\ud83d\udcd0 Form Analysis:\n  \u26a0\ufe0f  Shallow squats. Avg knee: 132\u00b0 \u2014 aim for <110\u00b0\n  \u26a0\ufe0f  Insufficient hip hinge: 122\u00b0 \u2014 lean forward slightly\n\n\u26a0\ufe0f  Form Errors Detected:\n  \ud83d\udd34 Left/right asymmetry: 249x (8300% of reps)\n\n\ud83d\udca1 Tip: Focus on equal weight distribution left and right.\n\n\ud83d\udcc8 Progress vs Last Session:\n  \ud83c\udd99 +3 more reps than last session (0 \u2192 3)\n\n\ud83c\udfaf Good start! Aim for more reps next session."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-13 17:45",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 130,
+    "error_counts": {
+      "knees_inward": 34,
+      "asymmetry": 35
+    },
+    "avg_angles": {
+      "avg_knee": 171.5,
+      "left_hip": 169.3,
+      "right_hip": 165.2,
+      "avg_hip": 167.2
+    },
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 2m 10s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-13 17:49",
+    "exercise": "plank",
+    "rep_count": 0,
+    "duration_secs": 45,
+    "error_counts": {
+      "hips_too_low": 204
+    },
+    "avg_angles": {
+      "back": 150.3
+    },
+    "summary": "=== SESSION SUMMARY ===\nExercise : PLANK\nReps     : 0\nDuration : 0m 45s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-13 17:51",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 47,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 47s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-14 14:04",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 46,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 46s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-14 14:09",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 83,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 1m 23s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-14 14:10",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 12,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 12s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-14 14:16",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 45,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 45s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-14 14:22",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 59,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 59s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-14 14:44",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 8,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 8s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-14 16:21",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 7,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 7s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-14 16:25",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 41,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 41s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-14 16:29",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 15,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 15s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-18 14:24",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 83,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 1m 23s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-18 14:32",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 62,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 1m 2s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-18 14:36",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 176,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 2m 56s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-18 14:44",
+    "exercise": "squat",
+    "rep_count": 2,
+    "duration_secs": 193,
+    "error_counts": {
+      "asymmetry": 328,
+      "knees_inward": 7
+    },
+    "avg_angles": {
+      "avg_knee": 139.9,
+      "left_hip": 146.3,
+      "right_hip": 131.2,
+      "avg_hip": 138.7
+    },
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 2\nDuration : 3m 13s\n\n\ud83d\udc22 Slow pace. Try to increase tempo.\n\n\ud83d\udcd0 Form Analysis:\n  \u26a0\ufe0f  Shallow squats. Avg knee: 140\u00b0 \u2014 aim for <110\u00b0\n  \u26a0\ufe0f  Insufficient hip hinge: 139\u00b0 \u2014 lean forward slightly\n\n\u26a0\ufe0f  Form Errors Detected:\n  \ud83d\udd34 Left/right asymmetry: 328x (16400% of reps)\n  \ud83d\udd34 Knees caving inward: 7x (350% of reps)\n\n\ud83d\udca1 Tip: Focus on equal weight distribution left and right.\n\n\ud83d\udcc8 Progress vs Last Session:\n  \ud83c\udd99 +2 more reps than last session (0 \u2192 2)\n\n\ud83c\udfaf Good start! Aim for more reps next session."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-18 14:46",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 71,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 1m 11s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-18 14:53",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 147,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 2m 27s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-18 14:56",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 99,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 1m 39s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-18 15:01",
+    "exercise": "squat",
+    "rep_count": 3,
+    "duration_secs": 203,
+    "error_counts": {
+      "asymmetry": 246,
+      "knees_inward": 1
+    },
+    "avg_angles": {
+      "avg_knee": 134.5,
+      "left_hip": 171.1,
+      "right_hip": 172.4,
+      "avg_hip": 171.8
+    },
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 3\nDuration : 3m 23s\n\n\ud83d\udc22 Slow pace. Try to increase tempo.\n\n\ud83d\udcd0 Form Analysis:\n  \u26a0\ufe0f  Shallow squats. Avg knee: 134\u00b0 \u2014 aim for <110\u00b0\n  \u26a0\ufe0f  Insufficient hip hinge: 172\u00b0 \u2014 lean forward slightly\n\n\u26a0\ufe0f  Form Errors Detected:\n  \ud83d\udd34 Left/right asymmetry: 246x (8200% of reps)\n  \ud83d\udfe1 Knees caving inward: 1x (33% of reps)\n\n\ud83d\udca1 Tip: Focus on equal weight distribution left and right.\n\n\ud83d\udcc8 Progress vs Last Session:\n  \ud83c\udd99 +3 more reps than last session (0 \u2192 3)\n\n\ud83c\udfaf Good start! Aim for more reps next session."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-21 12:17",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 23,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 23s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-21 12:20",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 80,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 1m 20s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-21 12:30",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 58,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 58s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-21 12:32",
+    "exercise": "squat",
+    "rep_count": 0,
+    "duration_secs": 38,
+    "error_counts": {},
+    "avg_angles": {},
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 0\nDuration : 0m 38s\n\n\u26a0\ufe0f  No reps detected this session.\n   Make sure your full body is visible to the camera."
+  },
+  {
+    "user_id": "",
+    "date": "2026-04-21 13:45",
+    "exercise": "squat",
+    "rep_count": 3,
+    "duration_secs": 255,
+    "error_counts": {
+      "asymmetry": 84,
+      "knees_inward": 60
+    },
+    "avg_angles": {
+      "avg_knee": 129.6,
+      "left_hip": 121.4,
+      "right_hip": 125.9,
+      "avg_hip": 123.6
+    },
+    "summary": "=== SESSION SUMMARY ===\nExercise : SQUAT\nReps     : 3\nDuration : 4m 15s\n\n\ud83d\udc22 Slow pace. Try to increase tempo.\n\n\ud83d\udcd0 Form Analysis:\n  \u26a0\ufe0f  Shallow squats. Avg knee: 130\u00b0 \u2014 aim for <110\u00b0\n  \u26a0\ufe0f  Insufficient hip hinge: 124\u00b0 \u2014 lean forward slightly\n\n\u26a0\ufe0f  Form Errors Detected:\n  \ud83d\udd34 Left/right asymmetry: 84x (2800% of reps)\n  \ud83d\udd34 Knees caving inward: 60x (2000% of reps)\n\n\ud83d\udca1 Tip: Focus on equal weight distribution left and right.\n\n\ud83d\udcc8 Progress vs Last Session:\n  \ud83c\udd99 +3 more reps than last session (0 \u2192 3)\n\n\ud83c\udfaf Good start! Aim for more reps next session."
+  }
+]

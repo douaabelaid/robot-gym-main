@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🏋️ Fitness Coach Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+
+<header>
+  <div class="logo">🏋️ FITNESS COACH</div>
+  <div class="header-right">
+    <span class="status-dot" id="serverDot"></span>
+    <span id="serverLabel">Connecting…</span>
+    <span class="status-dot ollama-dot" id="ollamaDot" style="margin-left:16px"></span>
+    <span id="ollamaLabel">Ollama</span>
+  </div>
+</header>
+
+<main>
+  <!-- Left: video + controls -->
+  <section class="video-section">
+    <div class="video-wrapper">
+      <img id="videoFeed" src="/video_feed" alt="Live Feed"/>
+      <div class="video-overlay" id="videoOverlay">
+        <span>📡 Connecting to Jetson…</span>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-green"  onclick="sendCmd('lock')">🔒 Lock</button>
+      <button class="btn btn-orange" onclick="sendCmd('unlock')">🔓 Unlock</button>
+      <button class="btn btn-blue"   onclick="sendCmd('reset_reps')">🔄 Reset Reps</button>
+      <button class="btn btn-purple" onclick="setExercise('squat')">🦵 Squat</button>
+      <button class="btn btn-purple" onclick="setExercise('pushup')">💪 Pushup</button>
+    </div>
+  </section>
+
+  <!-- Right: data panels -->
+  <section class="data-section">
+
+    <!-- Exercise + Lock status -->
+    <div class="card top-card">
+      <div class="exercise-badge" id="exerciseBadge">SQUAT</div>
+      <div class="lock-status" id="lockStatus">🔓 UNLOCKED</div>
+      <div class="session-timer" id="sessionTimer">00:00</div>
+    </div>
+
+    <!-- Rep counter -->
+    <div class="card rep-card">
+      <div class="rep-number" id="repCount">0</div>
+      <div class="rep-label">REPS</div>
+      <div class="phase-badge" id="phaseBadge">IDLE</div>
+    </div>
+
+    <!-- Error banner -->
+    <div class="card error-card" id="errorCard" style="display:none">
+      <div class="error-title">⚠️ FORM ERROR</div>
+      <div class="error-text" id="errorText"></div>
+    </div>
+
+    <!-- Angles panel -->
+    <div class="card angles-card">
+      <div class="card-title">📐 Joint Angles</div>
+      <div class="angles-grid" id="anglesGrid">
+        <div class="angle-item"><span class="angle-label">Knee avg</span><span class="angle-val" id="ang-avg_knee">—</span></div>
+        <div class="angle-item"><span class="angle-label">Hip L</span>   <span class="angle-val" id="ang-left_hip">—</span></div>
+        <div class="angle-item"><span class="angle-label">Hip R</span>   <span class="angle-val" id="ang-right_hip">—</span></div>
+        <div class="angle-item"><span class="angle-label">Elbow avg</span><span class="angle-val" id="ang-avg_elbow">—</span></div>
+        <div class="angle-item"><span class="angle-label">Back</span>    <span class="angle-val" id="ang-back">—</span></div>
+        <div class="angle-item"><span class="angle-label">FPS</span>     <span class="angle-val" id="fpsBadge">0</span></div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="card stats-card">
+      <div class="card-title">📊 Session Stats</div>
+      <div class="stats-grid">
+        <div class="stat"><div class="stat-num" id="statReps">0</div><div class="stat-lbl">Reps</div></div>
+        <div class="stat"><div class="stat-num" id="statFeedbacks">0</div><div class="stat-lbl">Feedbacks</div></div>
+      </div>
+    </div>
+
+    <!-- Feedback log -->
+    <div class="card log-card">
+      <div class="card-title">💬 Coach Feedback</div>
+      <ul class="feedback-list" id="feedbackList"></ul>
+    </div>
+
+  </section>
+</main>
+
+<script src="/static/dashboard.js"></script>
+</body>
+</html>
